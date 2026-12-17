@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hola, soy Yuliana</h1>
-  <h3>Desarrolladora Web Full Stack</h3>
+  <h3>Developer Full Stack</h3>
 
   <p>
     Egresada de Computación e Informática, actualmente en formación universitaria en Ingeniería de Sistemas Computacionales.<br/>
